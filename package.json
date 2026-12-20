@@ -1,0 +1,20 @@
+{
+  "name": "earth-orbital-ring",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "1:1 true-scale interactive 3D simulation of a Paul Birch-style Earth Orbital Ring",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.169.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
